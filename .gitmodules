@@ -1,0 +1,3 @@
+[submodule "Vendor/amneziawg-apple"]
+	path = Vendor/amneziawg-apple
+	url = https://github.com/amnezia-vpn/amneziawg-apple.git

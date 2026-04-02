@@ -1,0 +1,737 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		093702DB2EFA11670005C2A3 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 093702DA2EFA11670005C2A3 /* Lottie */; };
+		09BD05562EF77A730033895F /* WireGuardKit in Frameworks */ = {isa = PBXBuildFile; productRef = 09BD05552EF77A730033895F /* WireGuardKit */; };
+		09DD38D42EF6F00C00EA2E44 /* WireGuardKit in Frameworks */ = {isa = PBXBuildFile; productRef = 09DD38D32EF6F00C00EA2E44 /* WireGuardKit */; };
+		09DD38E02EF6F16600EA2E44 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 09DD38DF2EF6F16600EA2E44 /* NetworkExtension.framework */; };
+		09AA33342EFA00000000AA44 /* SystemExtensions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 09AA33332EFA00000000AA44 /* SystemExtensions.framework */; };
+		09DD38E82EF6F16600EA2E44 /* Tunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 09DD38DD2EF6F16500EA2E44 /* Tunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		09DD38EF2EF6F21E00EA2E44 /* WireGuardKit in Frameworks */ = {isa = PBXBuildFile; productRef = 09DD38EE2EF6F21E00EA2E44 /* WireGuardKit */; };
+		09FAC9952EF7183300A615C9 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 09FAC9942EF7183300A615C9 /* FirebaseAnalytics */; };
+		09FAC9972EF7183300A615C9 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 09FAC9962EF7183300A615C9 /* FirebaseCore */; };
+		09FAC9992EF7183300A615C9 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 09FAC9982EF7183300A615C9 /* FirebaseCrashlytics */; };
+		09FAC99B2EF7183300A615C9 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 09FAC99A2EF7183300A615C9 /* FirebaseMessaging */; };
+		09FAC9A32EF7193A00A615C9 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 09FAC9A22EF7193A00A615C9 /* FirebaseRemoteConfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		09DD38E62EF6F16600EA2E44 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09DD38B42EF6EC6800EA2E44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09DD38DC2EF6F16500EA2E44;
+			remoteInfo = Tunnel;
+		};
+		09DD38F02EF6F23C00EA2E44 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09DD38B42EF6EC6800EA2E44 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09DD38D52EF6F10C00EA2E44;
+			remoteInfo = WireGuardGoBridge;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		09DD38ED2EF6F16600EA2E44 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				09DD38E82EF6F16600EA2E44 /* Tunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		09DD38BC2EF6EC6800EA2E44 /* vezaruspro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = vezaruspro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		09DD38DD2EF6F16500EA2E44 /* Tunnel.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Tunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		09DD38DF2EF6F16600EA2E44 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		09AA33332EFA00000000AA44 /* SystemExtensions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemExtensions.framework; path = System/Library/Frameworks/SystemExtensions.framework; sourceTree = SDKROOT; };
+		09AA33332EFA00000000AA44 /* SystemExtensions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemExtensions.framework; path = System/Library/Frameworks/SystemExtensions.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		09DD38EC2EF6F16600EA2E44 /* Exceptions for "Tunnel" folder in "Tunnel" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 09DD38DC2EF6F16500EA2E44 /* Tunnel */;
+		};
+		09DD38F32EF6F99900EA2E44 /* Exceptions for "vesaruspro" folder in "vezaruspro" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 09DD38BB2EF6EC6800EA2E44 /* vezaruspro */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		09DD38BE2EF6EC6800EA2E44 /* vesaruspro */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				09DD38F32EF6F99900EA2E44 /* Exceptions for "vesaruspro" folder in "vezaruspro" target */,
+			);
+			path = vesaruspro;
+			sourceTree = "<group>";
+		};
+		09DD38E12EF6F16600EA2E44 /* Tunnel */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				09DD38EC2EF6F16600EA2E44 /* Exceptions for "Tunnel" folder in "Tunnel" target */,
+			);
+			path = Tunnel;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09DD38B92EF6EC6800EA2E44 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09FAC9952EF7183300A615C9 /* FirebaseAnalytics in Frameworks */,
+				09FAC9992EF7183300A615C9 /* FirebaseCrashlytics in Frameworks */,
+				09FAC99B2EF7183300A615C9 /* FirebaseMessaging in Frameworks */,
+				09FAC9A32EF7193A00A615C9 /* FirebaseRemoteConfig in Frameworks */,
+				09FAC9972EF7183300A615C9 /* FirebaseCore in Frameworks */,
+				09BD05562EF77A730033895F /* WireGuardKit in Frameworks */,
+				09DD38D42EF6F00C00EA2E44 /* WireGuardKit in Frameworks */,
+				093702DB2EFA11670005C2A3 /* Lottie in Frameworks */,
+				09AA33342EFA00000000AA44 /* SystemExtensions.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09DD38DA2EF6F16500EA2E44 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09DD38EF2EF6F21E00EA2E44 /* WireGuardKit in Frameworks */,
+				09DD38E02EF6F16600EA2E44 /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09DD38B32EF6EC6800EA2E44 = {
+			isa = PBXGroup;
+			children = (
+				09DD38BE2EF6EC6800EA2E44 /* vesaruspro */,
+				09DD38E12EF6F16600EA2E44 /* Tunnel */,
+				09DD38DE2EF6F16600EA2E44 /* Frameworks */,
+				09DD38BD2EF6EC6800EA2E44 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		09DD38BD2EF6EC6800EA2E44 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				09DD38BC2EF6EC6800EA2E44 /* vezaruspro.app */,
+				09DD38DD2EF6F16500EA2E44 /* Tunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		09DD38DE2EF6F16600EA2E44 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				09DD38DF2EF6F16600EA2E44 /* NetworkExtension.framework */,
+				09AA33332EFA00000000AA44 /* SystemExtensions.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXLegacyTarget section */
+		09DD38D52EF6F10C00EA2E44 /* WireGuardGoBridge */ = {
+			isa = PBXLegacyTarget;
+			buildArgumentsString = "$(ACTION)";
+			buildConfigurationList = 09DD38D62EF6F10C00EA2E44 /* Build configuration list for PBXLegacyTarget "WireGuardGoBridge" */;
+			buildPhases = (
+			);
+			buildToolPath = /usr/bin/make;
+			buildWorkingDirectory = "${BUILD_DIR%Build/*}Vendor/amneziawg-apple/Sources/WireGuardKitGo";
+			dependencies = (
+			);
+			name = WireGuardGoBridge;
+			packageProductDependencies = (
+			);
+			passBuildSettingsInEnvironment = 1;
+			productName = WireGuardGoBridge;
+		};
+/* End PBXLegacyTarget section */
+
+/* Begin PBXNativeTarget section */
+		09DD38BB2EF6EC6800EA2E44 /* vezaruspro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09DD38C72EF6EC6900EA2E44 /* Build configuration list for PBXNativeTarget "vezaruspro" */;
+			buildPhases = (
+				09DD38B82EF6EC6800EA2E44 /* Sources */,
+				09DD38B92EF6EC6800EA2E44 /* Frameworks */,
+				09DD38BA2EF6EC6800EA2E44 /* Resources */,
+				09DD38ED2EF6F16600EA2E44 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09DD38E72EF6F16600EA2E44 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				09DD38BE2EF6EC6800EA2E44 /* vesaruspro */,
+			);
+			name = vezaruspro;
+			packageProductDependencies = (
+				09DD38D32EF6F00C00EA2E44 /* WireGuardKit */,
+				09FAC9942EF7183300A615C9 /* FirebaseAnalytics */,
+				09FAC9962EF7183300A615C9 /* FirebaseCore */,
+				09FAC9982EF7183300A615C9 /* FirebaseCrashlytics */,
+				09FAC99A2EF7183300A615C9 /* FirebaseMessaging */,
+				09FAC9A22EF7193A00A615C9 /* FirebaseRemoteConfig */,
+				09BD05552EF77A730033895F /* WireGuardKit */,
+				093702DA2EFA11670005C2A3 /* Lottie */,
+			);
+			productName = vesaruspro;
+			productReference = 09DD38BC2EF6EC6800EA2E44 /* vezaruspro.app */;
+			productType = "com.apple.product-type.application";
+		};
+		09DD38DC2EF6F16500EA2E44 /* Tunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09DD38E92EF6F16600EA2E44 /* Build configuration list for PBXNativeTarget "Tunnel" */;
+			buildPhases = (
+				09DD38D92EF6F16500EA2E44 /* Sources */,
+				09DD38DA2EF6F16500EA2E44 /* Frameworks */,
+				09DD38DB2EF6F16500EA2E44 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09DD38F12EF6F23C00EA2E44 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				09DD38E12EF6F16600EA2E44 /* Tunnel */,
+			);
+			name = Tunnel;
+			packageProductDependencies = (
+				09DD38EE2EF6F21E00EA2E44 /* WireGuardKit */,
+			);
+			productName = Tunnel;
+			productReference = 09DD38DD2EF6F16500EA2E44 /* Tunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		09DD38B42EF6EC6800EA2E44 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					09DD38BB2EF6EC6800EA2E44 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					09DD38D52EF6F10C00EA2E44 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					09DD38DC2EF6F16500EA2E44 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 09DD38B72EF6EC6800EA2E44 /* Build configuration list for PBXProject "vesaruspro" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ru,
+			);
+			mainGroup = 09DD38B32EF6EC6800EA2E44;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				09BD05542EF77A730033895F /* XCLocalSwiftPackageReference "Vendor/amneziawg-apple" */,
+				093702D92EFA11670005C2A3 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 09DD38BD2EF6EC6800EA2E44 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				09DD38BB2EF6EC6800EA2E44 /* vezaruspro */,
+				09DD38D52EF6F10C00EA2E44 /* WireGuardGoBridge */,
+				09DD38DC2EF6F16500EA2E44 /* Tunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		09DD38BA2EF6EC6800EA2E44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09DD38DB2EF6F16500EA2E44 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		09DD38B82EF6EC6800EA2E44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09DD38D92EF6F16500EA2E44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09DD38E72EF6F16600EA2E44 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09DD38DC2EF6F16500EA2E44 /* Tunnel */;
+			targetProxy = 09DD38E62EF6F16600EA2E44 /* PBXContainerItemProxy */;
+		};
+		09DD38F12EF6F23C00EA2E44 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09DD38D52EF6F10C00EA2E44 /* WireGuardGoBridge */;
+			targetProxy = 09DD38F02EF6F23C00EA2E44 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09DD38C52EF6EC6900EA2E44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		09DD38C62EF6EC6900EA2E44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		09DD38C82EF6EC6900EA2E44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = vesaruspro/vesaruspro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				INFOPLIST_FILE = vesaruspro/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veilnet.vezaruspro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		09DD38C92EF6EC6900EA2E44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = vesaruspro/vesaruspro.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				INFOPLIST_FILE = vesaruspro/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.veilnet.vezaruspro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		09DD38D72EF6F10C00EA2E44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUGGING_SYMBOLS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		09DD38D82EF6F10C00EA2E44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				OTHER_CFLAGS = "";
+				OTHER_LDFLAGS = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		09DD38EA2EF6F16600EA2E44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_ENTITLEMENTS = Tunnel/Tunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tunnel/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Tunnel;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.9;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.veilnet.vezaruspro.network-extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		09DD38EB2EF6F16600EA2E44 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				CODE_SIGN_ENTITLEMENTS = Tunnel/Tunnel.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 11;
+				DEVELOPMENT_TEAM = 3Z3JQUHY48;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tunnel/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Tunnel;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.0.9;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.veilnet.vezaruspro.network-extension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09DD38B72EF6EC6800EA2E44 /* Build configuration list for PBXProject "vesaruspro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09DD38C52EF6EC6900EA2E44 /* Debug */,
+				09DD38C62EF6EC6900EA2E44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09DD38C72EF6EC6900EA2E44 /* Build configuration list for PBXNativeTarget "vezaruspro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09DD38C82EF6EC6900EA2E44 /* Debug */,
+				09DD38C92EF6EC6900EA2E44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09DD38D62EF6F10C00EA2E44 /* Build configuration list for PBXLegacyTarget "WireGuardGoBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09DD38D72EF6F10C00EA2E44 /* Debug */,
+				09DD38D82EF6F10C00EA2E44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09DD38E92EF6F16600EA2E44 /* Build configuration list for PBXNativeTarget "Tunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09DD38EA2EF6F16600EA2E44 /* Debug */,
+				09DD38EB2EF6F16600EA2E44 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		09BD05542EF77A730033895F /* XCLocalSwiftPackageReference "Vendor/amneziawg-apple" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "Vendor/amneziawg-apple";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		093702D92EFA11670005C2A3 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+		09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		093702DA2EFA11670005C2A3 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 093702D92EFA11670005C2A3 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
+		};
+		09BD05552EF77A730033895F /* WireGuardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09BD05542EF77A730033895F /* XCLocalSwiftPackageReference "Vendor/amneziawg-apple" */;
+			productName = WireGuardKit;
+		};
+		09DD38D32EF6F00C00EA2E44 /* WireGuardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09BD05542EF77A730033895F /* XCLocalSwiftPackageReference "Vendor/amneziawg-apple" */;
+			productName = WireGuardKit;
+		};
+		09DD38EE2EF6F21E00EA2E44 /* WireGuardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09BD05542EF77A730033895F /* XCLocalSwiftPackageReference "Vendor/amneziawg-apple" */;
+			productName = WireGuardKit;
+		};
+		09FAC9942EF7183300A615C9 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		09FAC9962EF7183300A615C9 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		09FAC9982EF7183300A615C9 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		09FAC99A2EF7183300A615C9 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		09FAC9A22EF7193A00A615C9 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 09FAC9932EF7183300A615C9 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 09DD38B42EF6EC6800EA2E44 /* Project object */;
+}
